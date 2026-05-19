@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 6 | Agua limpia y saneamiento</title>
+    <meta name="description" content="Sitio sobre el ODS 6: Agua limpia y saneamiento.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header id="inicio">
+        <div class="contenedor encabezado">
+            <a href="#inicio" class="logo">
+                <img src="img/logo-ods.png" alt="Logotipo oficial de Objetivos de Desarrollo Sostenible">
+            </a>
+
+            <input type="checkbox" id="menu">
+            <label for="menu" class="btn-menu">
+                <span class="oculto">Abrir o cerrar menú</span>
+                <span class="linea"></span>
+                <span class="linea"></span>
+                <span class="linea"></span>
+            </label>
+
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#desafio">Desafío</a>
+                <a href="#metas">Metas</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="contenedor hero-contenido">
+                <div class="hero-textos">
+                    <img src="img/ods-circulo.png" alt="" class="hero-circulo">
+                    <h1>Agua limpia y saneamiento para todas las personas.</h1>
+                    <p class="hero-descripcion">El ODS 6 busca garantizar el acceso al agua segura, al saneamiento y a una gestión responsable de los recursos hídricos. Sin agua limpia no hay salud, educación ni desarrollo posible.</p>
+                </div>
+
+                <aside class="formulario-box">
+                    <h2>Sumate al ODS 6</h2>
+                    <p>Dejá tu mail y elegí por dónde querés empezar.</p>
+
+                    <form action="#" method="get">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="tuemail@ejemplo.com" required>
+
+                        <label for="interes">Tema de interés</label>
+                        <select name="interes" id="interes" required>
+                            <option value="">Elegí una opción</option>
+                            <option value="consumo">Consumo responsable de agua</option>
+                            <option value="saneamiento">Saneamiento e higiene</option>
+                            <option value="ecosistemas">Cuidado de ríos y humedales</option>
+                        </select>
+
+                        <button type="submit">Quiero participar</button>
+                    </form>
+                </aside>
+            </div>
+        </section>
+
+        <section id="desafio">
+            <h2 class="oculto">Panorama actual del ODS 6</h2>
+            <div class="contenedor bloque-desafio">
+                <div class="caja-desafio caja-clara" aria-hidden="true"></div>
+
+                <figure class="caja-desafio desafio-foto desafio-foto-principal">
+                    <img src="img/canillaagua.jpg" alt="Canilla abierta llenando un vaso con agua">
+                </figure>
+
+                <article class="caja-desafio texto-desafio">
+                    <h2>El desafío no es solo abrir la canilla.</h2>
+                    <p>Según Naciones Unidas, en 2024 todavía había 2,1 mil millones de personas sin acceso a agua potable gestionada de forma segura, 3,4 mil millones sin saneamiento seguro y 1,7 mil millones sin servicios básicos de higiene en el hogar.</p>
+                    <p>El objetivo no se limita a llevar agua: también propone tratar aguas residuales, cuidar ecosistemas, usar mejor cada litro y fortalecer la participación de las comunidades en las decisiones.</p>
+                    <a href="https://sdgs.un.org/goals/goal6" target="_blank" rel="noopener noreferrer" class="boton-desafio">Conocer el objetivo</a>
+                </article>
+
+                <figure class="caja-desafio desafio-foto desafio-foto-secundaria">
+                    <img src="img/saltandoagua.jpg" alt="Grupo de personas saltando al agua en un lago">
+                </figure>
+
+                <div class="caja-desafio caja-oscura" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <section id="metas">
+            <div class="contenedor">
+                <h2>Metas clave del ODS 6</h2>
+
+                <div class="grilla-metas">
+                    <article class="card card-destacada card-1">
+                        <div class="imagen-card">
+                            <img src="img/manoagua.jpg" alt="Manos recibiendo agua limpia">
+                            <div class="etiqueta">Meta 6.1</div>
+                        </div>
+                        <div class="contenido-card">
+                            <h3>Agua segura</h3>
+                            <p>Garantizar agua potable segura y accesible para todas las personas antes de 2030.</p>
+                            <a href="https://sdgs.un.org/goals/goal6" target="_blank" rel="noopener noreferrer">Ver meta</a>
+                        </div>
+                    </article>
+
+                    <article class="card card-destacada card-2">
+                        <div class="imagen-card">
+                            <img src="img/reservaagua.jpg" alt="Vista aérea de una reserva o sistema de tratamiento de agua">
+                            <div class="etiqueta">Meta 6.2</div>
+                        </div>
+                        <div class="contenido-card">
+                            <h3>Saneamiento e higiene</h3>
+                            <p>Ampliar el acceso a baños adecuados, higiene y condiciones dignas, con foco en poblaciones vulnerables.</p>
+                            <a href="https://sdgs.un.org/goals/goal6" target="_blank" rel="noopener noreferrer">Ver meta</a>
+                        </div>
+                    </article>
+
+                    <article class="card card-destacada card-3">
+                        <div class="imagen-card">
+                            <img src="img/personasagua.jpg" alt="Personas disfrutando de un entorno con agua limpia y segura">
+                            <div class="etiqueta">Meta 6.6</div>
+                        </div>
+                        <div class="contenido-card">
+                            <h3>Proteger ecosistemas</h3>
+                            <p>Ríos, lagos, acuíferos y humedales sostienen la vida y deben recuperarse y cuidarse.</p>
+                            <a href="https://www.un.org/sustainabledevelopment/water-and-sanitation/" target="_blank" rel="noopener noreferrer">Explorar</a>
+                        </div>
+                    </article>
+
+                    <article class="card card-simple card-4">
+                        <div class="imagen-card">
+                            <img src="img/waterflow.jpg" alt="Agua en movimiento representando el uso responsable del recurso">
+                        </div>
+                        <div class="contenido-card">
+                            <h3>Usar mejor el agua</h3>
+                            <p>La eficiencia hídrica mejoró, pero Naciones Unidas advierte que el estrés hídrico sigue siendo severo en muchas regiones.</p>
+                            <a href="https://www.un.org/sustainabledevelopment/water-and-sanitation/" target="_blank" rel="noopener noreferrer">Leer más</a>
+                        </div>
+                    </article>
+
+                    <article class="card card-simple card-5">
+                        <div class="imagen-card">
+                            <img src="img/manospersonas.jpg" alt="Personas participando en una acción colectiva al aire libre">
+                        </div>
+                        <div class="contenido-card">
+                            <h3>Participación local</h3>
+                            <p>El ODS 6 también impulsa que las comunidades participen en la gestión del agua y del saneamiento.</p>
+                            <a href="https://sdgs.un.org/goals/goal6" target="_blank" rel="noopener noreferrer">Conocer</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="fuentes">
+        <div class="contenedor">
+            <h2>Fuentes y créditos</h2>
+            <p>Recursos tomados desde organismos oficiales de Naciones Unidas para el contenido y desde Unsplash para las imágenes utilizadas en esta página.</p>
+            <p><a href="https://www.un.org/sustainabledevelopment/water-and-sanitation/" target="_blank" rel="noopener noreferrer">Naciones Unidas | ODS 6: Agua limpia y saneamiento</a></p>
+            <p><a href="https://sdgs.un.org/goals/goal6" target="_blank" rel="noopener noreferrer">UN DESA | Goal 6 Targets and Progress</a></p>
+            <p><a href="https://www.un.org/sustainabledevelopment/" target="_blank" rel="noopener noreferrer">Naciones Unidas | Recursos oficiales de los ODS</a></p>
+            <p><a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash | Banco de imágenes</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="contenedor footer-contenido">
+            <h2>Redes sociales</h2>
+            <div class="redes">
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <img src="img/icon-linkedin.svg" alt="">
+                </a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <img src="img/icon-x.svg" alt="">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="img/icon-instagram.svg" alt="">
+                </a>
+                <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <img src="img/icon-whatsapp.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

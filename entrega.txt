@@ -1,0 +1,13 @@
+ODS elegido: ODS 6 - Agua limpia y saneamiento
+
+Breve descripción del enfoque conceptual:
+
+El sitio propone una lectura clara y visual del ODS 6, con una estructura responsive basada en los wireframes a seguir.
+
+El enfoque busca mostrar que el acceso al agua no se reduce a abrir una canilla, sino que también involucra saneamiento, cuidado de ecosistemas y participación comunitaria.
+La propuesta combina información oficial, imágenes y jerarquías visuales para comunicar el tema de forma directa, ordenada y accesible.
+
+
+Link Github:
+
+https://alanmedinak.github.io/Obligatorio1DD5

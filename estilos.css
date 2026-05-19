@@ -1,0 +1,888 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+:root{
+    --principal: #26BDE2;
+    --principal-oscuro: #1185A2;
+    --fondo: #F8FDFF;
+    --fondo-2: #E9F8FC;
+    --texto: #0D2530;
+    --blanco: white;
+    --borde: #0D2530;
+    --linea: #BEDFEA;
+    --fuente-texto: "Source Sans 3", sans-serif;
+    --fuente-titulos: "Archivo", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body{
+    color: var(--texto);
+    background-color: var(--blanco);
+    font-family: var(--fuente-texto);
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a{
+    color: var(--texto);
+}
+
+p{
+    line-height: 1.6em;
+    font-size: 1.02rem;
+}
+
+h1, h2, h3{
+    line-height: 1.15em;
+    font-family: var(--fuente-titulos);
+    letter-spacing: -0.03em;
+}
+
+button,
+input,
+select{
+    font: inherit;
+}
+
+.contenedor{
+    width: 90%;
+    max-width: 1280px;
+    margin: auto;
+}
+
+/* Oculta texto  sin SACARLO */
+.oculto{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+}
+
+header{
+    background-color: var(--blanco);
+    border-bottom: 1px solid var(--linea);
+}
+
+.encabezado{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.1em 0;
+    position: relative;
+}
+
+.logo{
+    width: 220px;
+    max-width: 62vw;
+    display: block;
+}
+
+.logo img{
+    width: 100%;
+}
+
+#menu{
+    display: none;
+}
+
+.btn-menu{
+    width: 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.btn-menu .linea{
+    display: block;
+    height: 4px;
+    border-radius: 10px;
+    background-color: var(--texto);
+}
+
+nav{
+    display: none;
+    background-color: var(--blanco);
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 100%;
+    padding: 1em 0 1.4em;
+}
+
+/* Checkbox invisible */
+#menu:checked ~ nav{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+}
+
+nav a{
+    display: block;
+    width: 90%;
+    margin: auto;
+    padding: 0.7em 1em;
+    border: 1px solid var(--borde);
+    border-radius: 100px;
+    text-align: center;
+    font-weight: 700;
+    background-color: var(--blanco);
+    font-family: var(--fuente-titulos);
+    font-size: 0.92rem;
+    letter-spacing: 0.01em;
+}
+
+nav a,
+.formulario-box button,
+.contenido-card a,
+.card,
+.redes a{
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+nav a:hover{
+    background-color: var(--texto);
+    color: var(--blanco);
+}
+
+.hero{
+    background:
+        linear-gradient(180deg, var(--fondo) 0%, var(--fondo-2) 100%);
+    padding: 0 0 3em;
+}
+
+.hero-contenido{
+    position: relative;
+}
+
+.hero-textos{
+    text-align: center;
+    padding: 8.7em 0 0;
+}
+
+.hero-circulo{
+    width: 92px;
+    position: absolute;
+    top: 2.6em;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.95;
+}
+
+.hero h1{
+    font-size: 2.25em;
+    margin: 0 auto 0.55em;
+    max-width: 10ch;
+    font-weight: 800;
+}
+
+.hero-descripcion{
+    font-size: 1.08rem;
+    display: none;
+}
+
+.formulario-box{
+    background-color: var(--principal-oscuro);
+    color: var(--blanco);
+    padding: 2em 1.4em;
+    border-radius: 36px;
+    margin-top: 2em;
+    box-shadow: 0 20px 40px rgba(13, 37, 48, 0.12);
+}
+
+.formulario-box h2{
+    font-size: 1.9em;
+    margin-bottom: 0.3em;
+    text-align: center;
+    font-weight: 700;
+}
+
+.formulario-box p{
+    text-align: center;
+    margin-bottom: 1.3em;
+}
+
+.formulario-box label{
+    display: block;
+    margin-bottom: 0.4em;
+    font-size: 0.95em;
+    font-weight: 600;
+}
+
+.formulario-box input,
+.formulario-box select{
+    width: 100%;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    padding: 0.85em 1em;
+    margin-bottom: 1em;
+    font-size: 1em;
+}
+
+.formulario-box button,
+.contenido-card a{
+    background-color: var(--texto);
+    color: var(--blanco);
+    border: 1px solid var(--texto);
+    border-radius: 100px;
+    padding: 0.8em 1.3em;
+    display: inline-block;
+    font-weight: 700;
+    font-family: var(--fuente-titulos);
+    font-size: 0.92rem;
+    letter-spacing: 0.01em;
+}
+
+.formulario-box button{
+    width: 100%;
+    cursor: pointer;
+}
+
+.formulario-box button:hover,
+.contenido-card a:hover{
+    background-color: transparent;
+    color: var(--texto);
+}
+
+.imagen-vacia{
+    background:
+        linear-gradient(180deg, #F9FCFD 0%, #EDF6F9 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.imagen-vacia::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(13, 37, 48, 0.08);
+}
+
+.circulo-decoracion{
+    width: 150px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.15;
+}
+
+#desafio{
+    padding: 4em 0;
+}
+
+/* Base mobile */
+.bloque-desafio{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "claro"
+        "foto-principal"
+        "texto"
+        "foto-secundaria"
+        "oscura";
+    gap: 1.6rem;
+}
+
+.caja-desafio{
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.desafio-foto{
+    min-height: 0;
+}
+
+.desafio-foto img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caja-clara{
+    grid-area: claro;
+    min-height: 6.5rem;
+    background: linear-gradient(135deg, #E9F8FC 0%, #B9EAF5 100%);
+}
+
+.caja-oscura{
+    grid-area: oscura;
+    min-height: 6rem;
+    background: linear-gradient(135deg, #E9F8FC 0%, #B9EAF5 100%);
+}
+
+.texto-desafio{
+    grid-area: texto;
+    background-color: var(--fondo-2);
+    padding: 2em 1.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.texto-desafio h2{
+    font-size: 2.25em;
+    margin-bottom: 0.5em;
+    font-weight: 800;
+    max-width: 11ch;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.texto-desafio p{
+    margin-bottom: 1em;
+}
+
+.desafio-foto-principal{
+    grid-area: foto-principal;
+    min-height: 15rem;
+}
+
+.desafio-foto-principal img{
+    object-position: center 24%;
+}
+
+.desafio-foto-secundaria{
+    grid-area: foto-secundaria;
+    min-height: 12rem;
+}
+
+.desafio-foto-secundaria img{
+    object-position: center;
+}
+
+.boton-desafio{
+    background-color: var(--texto);
+    color: var(--blanco);
+    border: 1px solid var(--texto);
+    border-radius: 100px;
+    padding: 0.8em 1.3em;
+    display: inline-block;
+    font-weight: 700;
+    font-family: var(--fuente-titulos);
+    font-size: 0.92rem;
+    letter-spacing: 0.01em;
+    align-self: center;
+}
+
+.boton-desafio:hover{
+    background-color: transparent;
+    color: var(--texto);
+}
+
+#metas{
+    padding: 1.5em 0 4em;
+}
+
+#metas h2{
+    font-size: 2.25em;
+    margin-bottom: 1em;
+}
+
+.grilla-metas{
+    display: grid;
+    gap: 1.4em;
+}
+
+.card{
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: var(--blanco);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.imagen-card{
+    position: relative;
+    height: 15.5rem;
+    overflow: hidden;
+}
+
+.imagen-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.etiqueta{
+    position: absolute;
+    top: 1em;
+    right: 0;
+    background-color: var(--texto);
+    color: var(--blanco);
+    padding: 0.8em 1.4em;
+    font-weight: 700;
+}
+
+.card-2 .etiqueta{
+    background-color: #A0D8E8;
+    color: var(--texto);
+}
+
+.card-3 .etiqueta{
+    background-color: var(--blanco);
+    color: var(--texto);
+}
+
+.contenido-card{
+    padding: 1.2em 1em 1.4em;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.contenido-card h3{
+    font-size: 1.7em;
+    margin-bottom: 0.5em;
+    font-weight: 700;
+}
+
+.contenido-card p{
+    margin-bottom: 1.1em;
+}
+
+.contenido-card a{
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.card-destacada .contenido-card{
+    padding-top: 1.4em;
+}
+
+.card-simple .contenido-card{
+    padding: 1.6em 1.2em;
+}
+
+.card:hover{
+    border-color: var(--principal-oscuro);
+    background-color: var(--fondo);
+}
+
+.fuentes{
+    padding: 0 0 3.5em;
+}
+
+.fuentes .contenedor{
+    border-top: 1px solid var(--linea);
+    padding-top: 2em;
+}
+
+.fuentes h2{
+    font-size: 1.4em;
+    margin-bottom: 0.7em;
+}
+
+.fuentes p{
+    margin-bottom: 0.6em;
+    max-width: 760px;
+}
+
+.fuentes a{
+    font-weight: 600;
+}
+
+footer{
+    background-color: var(--fondo-2);
+    padding: 2.4em 0;
+    border-top: 1px solid var(--linea);
+}
+
+.footer-contenido{
+    text-align: center;
+}
+
+.footer-contenido h2{
+    font-size: 1.1rem;
+    font-family: var(--fuente-texto);
+    letter-spacing: 0;
+    font-weight: 700;
+    margin-bottom: 0.6em;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 0.8em;
+    flex-wrap: wrap;
+}
+
+.redes a{
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--borde);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--blanco);
+}
+
+.redes img{
+    width: 20px;
+    height: 20px;
+}
+
+.redes a:hover{
+    border-color: var(--principal-oscuro);
+    background-color: var(--fondo);
+}
+
+@media all and (min-width:768px){
+
+    .logo{
+        width: 250px;
+    }
+
+    .btn-menu{
+        display: none;
+    }
+
+    nav{
+        display: flex;
+        gap: 1em;
+        position: static;
+        width: auto;
+        padding: 0;
+    }
+
+    nav a{
+        width: auto;
+        margin: 0;
+        min-width: 108px;
+        padding: 0.6em 0.9em;
+        font-size: 0.88rem;
+    }
+
+    .hero{
+        padding: 0 0 4em;
+    }
+
+    .hero-textos{
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 10rem 0 1.2em;
+        text-align: center;
+    }
+
+    .hero h1{
+        font-size: 3.8em;
+        max-width: 11ch;
+        margin: 0 auto 0.4em;
+    }
+
+    .hero-descripcion{
+        max-width: 620px;
+        margin: 0 auto;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .formulario-box{
+        max-width: 900px;
+        margin: 1.8em auto 0;
+        padding: 1.6em 1.8em;
+    }
+
+    .formulario-box form{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: end;
+        gap: 1em;
+    }
+
+    .formulario-box form label{
+        width: 100%;
+        text-align: left;
+    }
+
+    .formulario-box input,
+    .formulario-box select{
+        margin-bottom: 0;
+    }
+
+    .formulario-box form > label:nth-of-type(1),
+    .formulario-box form > label:nth-of-type(2){
+        display: none;
+    }
+
+    .formulario-box input,
+    .formulario-box select,
+    .formulario-box button{
+        width: 31%;
+    }
+
+    /* En tablet el bloque cambia de composicion */
+    .bloque-desafio{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "claro texto"
+            "foto-principal texto"
+            "foto-secundaria oscura";
+        align-items: stretch;
+        gap: 1.2rem;
+    }
+
+    .caja-clara{
+        min-height: 9rem;
+    }
+
+    .caja-oscura{
+        min-height: 10rem;
+    }
+
+    .desafio-foto-principal{
+        min-height: 19rem;
+    }
+
+    .desafio-foto-secundaria{
+        min-height: 14rem;
+    }
+
+    .texto-desafio{
+        padding: 2.1em 1.8em;
+        text-align: center;
+    }
+
+    .grilla-metas{
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+
+    .imagen-card{
+        height: 17rem;
+    }
+
+    .card-3{
+        grid-column: 1 / 2;
+        grid-row: 2 / 4;
+        height: auto;
+        align-self: start;
+    }
+
+    .card-3 .imagen-card{
+        height: 15rem;
+    }
+
+    .card-4{
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+    }
+
+    .card-5{
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+    }
+
+    .card-4 .imagen-card,
+    .card-5 .imagen-card{
+        height: 9.5rem;
+    }
+
+    .card-simple .contenido-card{
+        padding: 1.2em 1em 1.3em;
+    }
+
+    .card-simple .contenido-card h3{
+        font-size: 1.45em;
+    }
+}
+
+@media all and (min-width:1200px){
+
+    .logo{
+        width: 360px;
+    }
+
+    .hero{
+        padding: 0 0 5em;
+    }
+
+    .hero-contenido{
+        display: grid;
+        grid-template-columns: 1fr 22rem;
+        gap: 3rem;
+        align-items: end;
+        min-height: 43rem;
+        max-width: 1100px;
+        margin: 0 auto;
+        justify-content: center;
+    }
+
+    .hero-textos{
+        width: 100%;
+        min-height: 0;
+        padding: 14rem 0 0;
+        max-width: 40rem;
+        justify-self: center;
+        align-self: center;
+        text-align: center;
+    }
+
+    .hero h1{
+        font-size: 4.6em;
+        max-width: 12ch;
+        margin: 0 auto 0.55em;
+    }
+
+    .hero-descripcion{
+        max-width: 40rem;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 1.22rem;
+        display: block;
+    }
+
+    .hero-circulo{
+        width: 120px;
+        top: 3.2rem;
+    }
+
+    .formulario-box{
+        width: 100%;
+        max-width: 22rem;
+        margin: 0 0 -2rem;
+        padding: 2.4em 2em;
+        justify-self: end;
+    }
+
+    .imagen-card{
+        height: 15rem;
+    }
+
+    .formulario-box form{
+        display: block;
+    }
+
+    .formulario-box input,
+    .formulario-box select,
+    .formulario-box button{
+        width: 100%;
+        margin-bottom: 1em;
+    }
+
+    .formulario-box form > label:nth-of-type(1),
+    .formulario-box form > label:nth-of-type(2){
+        display: block;
+    }
+
+    #desafio{
+        padding-top: 5.5em;
+    }
+
+    .bloque-desafio{
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "claro texto texto oscura"
+            "foto-principal texto texto foto-secundaria";
+        align-items: stretch;
+        gap: 1.2rem;
+    }
+
+    .caja-clara,
+    .caja-oscura{
+        min-height: 0;
+    }
+
+    .desafio-foto-principal{
+        min-height: 14rem;
+    }
+
+    .desafio-foto-principal img{
+        object-position: center 20%;
+    }
+
+    .desafio-foto-secundaria{
+        min-height: 14rem;
+    }
+
+    .texto-desafio{
+        padding: 2.5em 2.2em;
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .texto-desafio h2,
+    #metas h2{
+        font-size: 4.2em;
+    }
+
+    .texto-desafio p{
+        max-width: 640px;
+        font-size: 1.15rem;
+    }
+
+    .texto-desafio h2{
+        margin-left: 0;
+        margin-right: 0;
+        max-width: 8ch;
+    }
+
+    .boton-desafio{
+        align-self: flex-start;
+    }
+
+    .fuentes h2{
+        font-size: 1.6em;
+    }
+
+    .grilla-metas{
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .card-1,
+    .card-2,
+    .card-3{
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .card-4,
+    .card-5{
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .card-4{
+        grid-column: 2 / 4;
+    }
+
+    .card-5{
+        grid-column: 4 / 6;
+    }
+
+    .footer-contenido{
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 2em;
+        text-align: left;
+    }
+
+    .footer-contenido h2{
+        font-size: 1rem;
+        margin-bottom: 0;
+    }
+}
